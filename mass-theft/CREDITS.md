@@ -1,6 +1,6 @@
 # Credits
 
-**Mass Theft: Episodes from Housatonic** is a fan-made parody. It is not connected to Rockstar Games, BRTA, Metro-North, or any business in Housatonic. Every character and crime in it is fictional.
+**Mass Theft: Episodes from Housatonic** is a fan-made parody. It is not connected to Rockstar Games, or any transit agency, railroad or business in Housatonic. Every character and crime in it is fictional.
 
 ## Music (credit required)
 

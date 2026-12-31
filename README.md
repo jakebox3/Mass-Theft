@@ -1,5 +1,7 @@
 # Mass Theft: Episodes from Housatonic
 
+![Mass Theft: Episodes from Housatonic](mass-theft/logo.webp)
+
 **[Play it in your browser](https://jakebox3.github.io/Mass-Theft/)** on a computer or a phone. On an iPhone, open it in Safari, tap Share, then Add to Home Screen.
 
 ## Download
